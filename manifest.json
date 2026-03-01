@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Deadline Tracker",
+  "version": "1.0",
+  "description": "Track your deadlines",
+  "action": {
+    "default_popup": ""
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": ["storage", "tabs"]
+}
